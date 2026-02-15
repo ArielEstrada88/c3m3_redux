@@ -1,0 +1,48 @@
+# Node dependencies
+/node_modules/
+
+# Build outputs
+/dist/
+/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vite cache
+/.vite/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# MacOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails and temporary files
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+*.swo
+*.tmp
+
+# Optional: Lock files if you want to regenerate (sometimes optional)
+/package-lock.json
+/yarn.lock
+
+# Coverage reports (if you add tests later)
+coverage/
